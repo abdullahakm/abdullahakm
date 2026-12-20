@@ -1,88 +1,95 @@
-<h1 align="center">Abdullah Awais</h1>
-<p align="center"><strong>Software Engineer | C# | .NET | React | SQL Server | Azure</strong></p>
-<p align="center">Islamabad, Pakistan · <a href="mailto:abdullahawais.work@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/abdullah-awais7">LinkedIn</a> · <a href="https://github.com/abdullahakm">GitHub</a></p>
+# Abdullah Awais
 
-## About
+### Software Engineer | C# | .NET | React | SQL Server | Azure
 
-Full-stack software engineer with 3+ years of experience building web applications across event management, claims, visitor management and e-learning. I work across APIs, front-end features, databases and production support, and have experience planning delivery and mentoring developers.
+Islamabad, Pakistan · [Email](mailto:abdullahawais.work@gmail.com) · [LinkedIn](https://www.linkedin.com/in/abdullah-awais7) · [GitHub](https://github.com/abdullahakm)
 
-I use GitHub Copilot and Claude daily for coding, and review AI-generated changes before integration.
+Full-stack software engineer with 3+ years of experience building web applications across event management, claims, visitor management and e-learning. Experienced in C#/.NET API development, React and Angular features, SQL Server, production support, feature planning and mentoring. Uses GitHub Copilot and Claude daily for coding, and reviews AI-generated changes before integration.
 
-## Technologies
+---
 
-**Languages:** C#, JavaScript, TypeScript, SQL  
-**Backend and APIs:** .NET, ASP.NET Core Web API, ASP.NET MVC, Entity Framework Core, ADO.NET, Dapper (limited hands-on experience), REST APIs  
-**Frontend:** React, Angular, HTML, CSS, React Testing Library  
-**Databases:** Microsoft SQL Server, T-SQL, parameterized queries, stored procedures, indexes, query optimisation, database schema design  
-**Testing:** xUnit, Vitest, unit testing, automated regression testing  
-**Cloud:** Azure Functions, Azure Blob Storage, Application Insights  
-**Tools and collaboration:** Git, GitHub, GitHub Copilot, Claude, Azure DevOps Boards and Repos, Jira, Bitbucket  
-**Architecture and practices:** Three-layer architecture, Clean Architecture, design patterns, SOLID, DRY, KISS, code reviews
+### Technologies and skills
 
-## Experience
+- **Languages:** C#, JavaScript, TypeScript, SQL
+- **Backend and APIs:** .NET, ASP.NET Core Web API, ASP.NET MVC, Entity Framework Core, ADO.NET, Dapper (limited hands-on experience), REST APIs
+- **Frontend:** React, Angular, HTML, CSS, React Testing Library
+- **Databases:** Microsoft SQL Server, T-SQL, parameterized queries, stored procedures, indexes, query optimisation, database schema design
+- **Testing:** xUnit, Vitest, unit testing, automated regression testing
+- **Cloud:** Azure Functions, Azure Blob Storage, Application Insights
+- **AI coding tools:** GitHub Copilot, Claude
+- **Tools and collaboration:** Azure DevOps Boards and Repos, Git, GitHub, Jira, Bitbucket
+- **Architecture and practices:** Three-layer architecture, Clean Architecture, design patterns, SOLID, DRY, KISS, code reviews
 
-### Wicked Digital · Mid-Level Software Engineer
-*September 2025–Present · Remote*
+---
 
-Working across AttendIn, an event management platform, and Orbit, a claims management platform. My work includes API and React development, database design, production support, feature planning, developer mentoring and pull-request reviews.
+### Experience
 
-### ID-ware · Junior Software Engineer
-*January 2024–May 2025*
+**Wicked Digital** — *Mid-Level Software Engineer* · September 2025–Present · Remote
 
-Developed ASP.NET Core Web APIs and Angular features for a visitor management product. Worked with C#, Entity Framework Core and SQL Server.
+Working across AttendIn, an event management platform, and Orbit, a claims management platform. Building APIs and React features, supporting production systems, planning feature delivery, mentoring developers and reviewing pull requests.
 
-### Netrex Cloud · Junior Software Engineer
-*May 2023–December 2023*
+**ID-ware** — *Junior Software Engineer* · January 2024–May 2025
 
-Built full-stack features for an ASP.NET MVC e-learning platform and developed a WinForms inventory management system.
+Developed ASP.NET Core Web APIs and Angular features for a visitor management product using C#, Entity Framework Core and SQL Server. Maintained and improved more than 2,000 legacy unit tests, added bulk Excel upload and multilingual portal support, and upgraded the User Management module while maintaining existing functionality.
 
-## Selected projects
+**Netrex Cloud** — *Junior Software Engineer* · May 2023–December 2023
 
-### AttendIn · Event management
-- Built a Network Score engine with 13 scoring actions across four groups, including limits, time windows, clawbacks and score expiry.
-- Designed the database schema for roles, permissions and policies in organiser-side user management.
-- Developed a daily Azure Timer Function to recalculate member levels, React features, and tests using Vitest and React Testing Library.
-- Implemented customisable OTP, ticket and invitation communications; also developed friend-request tracking and finance and ticket analytics.
+Built full-stack features for an ASP.NET MVC e-learning platform using C#, ADO.NET, SQL Server and stored procedures. Also developed a WinForms inventory management system using complex SQL joins and a normalised database design.
 
-**Technologies:** C#, ASP.NET Core, React, SQL Server, Azure Functions, Vitest
+---
 
-### Orbit · Claims management
-- Led backend work on multi-step draft enquiries, including persistence for saving, resuming and converting enquiries into cases.
-- Planned work across backend and front-end tasks, clarified requirements and mentored developers on requirements and database schema design.
-- Built legacy enquiry synchronisation with Azure Timer Functions and Blob Storage leases; diagnosed a production synchronisation issue using Application Insights.
-- Delivered dashboard, client management, action-item and finance reporting APIs. Compared approximately 40-table schemas for a migration and produced ERDs.
+### Projects
 
-**Technologies:** C#, ASP.NET Core, React, SQL Server, Azure Functions, Azure Blob Storage, Application Insights
+**Orbit — Claims management** *(Wicked Digital)*
 
-### Visitor management
+- Led backend work on multi-step draft enquiries, including persistence so users could save, resume and convert enquiries into cases.
+- Planned backend and front-end tasks, clarified requirements and mentored developers on requirements and database schema design.
+- Built legacy enquiry synchronisation using an Azure Timer Function and Blob Storage leases; diagnosed a production synchronisation issue using Application Insights.
+- Delivered Action Items APIs, Team Performance Dashboard APIs, Client Management with SLA inheritance and drill-down finance reporting APIs.
+- Compared approximately 40-table schemas for a migration and produced current and proposed ERDs.
+
+`C#/.NET · ASP.NET Core Web API · React · SQL Server · Azure`
+
+**AttendIn — Event management** *(Wicked Digital)*
+
+- Built a Network Score engine with 13 scoring actions across four groups, including limits, time windows, clawbacks and score expiry; wrote unit tests for every supported action.
+- Developed a daily Azure Timer Function to recalculate member levels and designed the database schema for roles, permissions and policies in organiser-side user management.
+- Developed React features and tests using Vitest and React Testing Library.
+- Implemented customisable OTP, ticket and invitation communications using the Factory pattern; developed friend-request tracking and finance and ticket analytics.
+
+`C#/.NET · ASP.NET Core · React · SQL Server · Azure Functions · Vitest`
+
+**Visitor management** *(ID-ware)*
+
 - Developed ASP.NET Core Web APIs and Angular features using Entity Framework Core and SQL Server.
 - Maintained and improved more than 2,000 legacy unit tests; added bulk Excel upload and multilingual portal support.
 
-**Technologies:** C#, ASP.NET Core, Angular, Entity Framework Core, SQL Server
+`C#/.NET · ASP.NET Core · Angular · Entity Framework Core · SQL Server`
 
-### E-learning platform
+**E-learning platform** *(Netrex Cloud)*
+
 - Built registration, login, student, instructor and admin modules using ASP.NET MVC, ADO.NET, SQL Server and stored procedures.
 - Used parameterized queries and a three-layer architecture.
 
-**Technologies:** C#, ASP.NET MVC, ADO.NET, SQL Server
+`C# · ASP.NET MVC · ADO.NET · SQL Server`
 
-### Dreamers · Multi-tenant portfolio builder
+**Dreamers — Multi-tenant portfolio builder**
+
 Built a multi-tenant portfolio application and added xUnit tests for core application behaviour.
 
-**Technologies:** .NET, React, TypeScript, xUnit
+`.NET · React · TypeScript · xUnit`
 
-## Education
+---
+
+### Education
 
 **Bachelor of Science in Software Engineering**  
 Gomal University, Dera Ismail Khan · 2019–2023 · CGPA: 3.94/4.00
 
-## GitHub activity
+---
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abdullahakm&show_icons=true&hide_border=true&theme=transparent" alt="GitHub statistics for Abdullah Awais" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdullahakm&layout=compact&hide_border=true&theme=transparent" alt="Most used languages in public repositories" height="165">
-</p>
+### Connect
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abdullahakm&theme=github-compact&hide_border=true" alt="GitHub contribution activity" width="100%">
-</p>
+- **Email:** [abdullahawais.work@gmail.com](mailto:abdullahawais.work@gmail.com)
+- **LinkedIn:** [linkedin.com/in/abdullah-awais7](https://www.linkedin.com/in/abdullah-awais7)
+- **GitHub:** [github.com/abdullahakm](https://github.com/abdullahakm)
